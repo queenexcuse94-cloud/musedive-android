@@ -1,4 +1,6 @@
-# MuseDive for Android
+# MuseDive Community
+
+**非公式コミュニティ版。** AokiRed が管理する [notef-neighbor の MuseDive for Android](https://github.com/notef-neighbor/musedive-android) の派生版です。簡体字中国語、ローカル QR スキャン、独立したアプリ ID を追加しています。原作者による公認版ではありません。[コミュニティ版のリリース](https://github.com/queenexcuse94-cloud/musedive-android/releases)。
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 

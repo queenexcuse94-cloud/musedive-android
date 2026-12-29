@@ -8,12 +8,12 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "gg.neighbor.musedive"
+        applicationId = "io.github.queenexcuse94cloud.musedive.community"
         // 26: notification channels, startForegroundService and continued gestures (DESIGN.md "SDK levels").
         minSdk = 26
         targetSdk = 36
         versionCode = 103
-        versionName = "0.1.3"
+        versionName = "0.1.3-community.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

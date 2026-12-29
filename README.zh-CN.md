@@ -1,4 +1,6 @@
-# MuseDive for Android
+# MuseDive Community
+
+**非官方社区版。** 由 AokiRed 维护，基于 [notef-neighbor 开发的 MuseDive for Android](https://github.com/notef-neighbor/musedive-android)。新增简体中文界面与文档、本地二维码扫描及独立应用标识，并非原作者认可的官方版本。[社区版下载](https://github.com/queenexcuse94-cloud/musedive-android/releases)。
 
 [English](README.md) · [日本語](README.ja.md)
 

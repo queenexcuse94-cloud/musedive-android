@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_brand">musedive for android</string>
+    <string name="home_brand">MuseDive Community</string>
     <string name="mode_boot">boot</string>
     <string name="mode_idle">idle</string>
     <string name="mode_listening">listening</string>

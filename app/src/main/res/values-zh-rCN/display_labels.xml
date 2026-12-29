@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_brand">MuseDive &#x5B89;&#x5353;&#x7248;</string>
+    <string name="home_brand">MuseDive Community</string>
     <string name="mode_boot">&#x542F;&#x52A8;&#x4E2D;</string>
     <string name="mode_idle">&#x7A7A;&#x95F2;</string>
     <string name="mode_listening">&#x8046;&#x542C;&#x4E2D;</string>

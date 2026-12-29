@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">MuseDive</string>
+    <string name="app_name">MuseDive Community</string>
     <string name="a11y_label">MuseDive</string>
     <string name="a11y_summary">頼んだときに Muse がこの電話を使えるようにします</string>
     <string name="a11y_description">MuseDive は、あなたが頼んだときに、あなた自身の Muse が画面の文字を読み、タップ・スワイプ・入力・アプリを開く操作をできるようにします。画面の内容は、インターネット経由で Meta のサーバー上にあるあなたの Muse に、必要な指示のときだけ送られます。最新のスクリーンショット 1 枚は、次に撮るまで Muse のファイル（gadget-data/android-screen.jpg）に残ります。MuseDive 自身は何も保存しません。パスワード欄は読みません。MuseDive は障がいのある方のための支援ツールではありません。</string>

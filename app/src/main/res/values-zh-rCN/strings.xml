@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">MuseDive</string>
+  <string name="app_name">MuseDive Community</string>
   <string name="a11y_label">MuseDive</string>
   <string name="a11y_summary">在你提出请求时，让 Muse 使用这部手机</string>
   <string name="a11y_description">MuseDive 让你的 Muse 在你提出请求时读取屏幕文字，并执行点击、滑动、输入和打开应用等操作。屏幕内容仅在相关指令需要时通过互联网发送给运行于 Meta 服务器上的 Muse。最近一次截图保留在 Muse 的文件中（gadget-data/android-screen.jpg），直至下一张截图替换它；原版 MuseDive 自身不存储这些内容。不会读取密码字段。本应用并非面向残障人士的辅助工具。</string>

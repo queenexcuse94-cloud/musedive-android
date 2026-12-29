@@ -1,4 +1,6 @@
-# MuseDive for Android
+# MuseDive Community
+
+**Unofficial community edition.** Maintained by AokiRed, based on [MuseDive for Android by notef-neighbor](https://github.com/notef-neighbor/musedive-android). Changes: Simplified Chinese UI and documentation, local QR scanning alternative, independent app identity. This edition is not endorsed by the upstream author. [Community releases](https://github.com/queenexcuse94-cloud/musedive-android/releases).
 
 [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
